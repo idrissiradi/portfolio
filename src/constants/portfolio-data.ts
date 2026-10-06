@@ -405,5 +405,5 @@ export const socialLinks = {
 	linkedin: 'https://www.linkedin.com/in/idrissi-radi-ahmed/',
 	x: 'https://x.com/idrissiradi',
 	email: 'idrissiradi@gmail.com',
-	cv: 'https://drive.google.com/file/d/14EJj9YARLtFIsvl0LTdF7Y8rcTb_KLK8/preview',
+	cv: 'https://drive.google.com/file/d/1tw2fTA12vEwvv3KPygQz8976vMMA_YJx/preview',
 };
