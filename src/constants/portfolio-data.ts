@@ -383,17 +383,9 @@ export const certificates = [
 ];
 
 export const socialLinks = {
-<<<<<<< Updated upstream
-	github: 'https://github.com/idrissiradi',
-	linkedin: 'https://www.linkedin.com/in/idrissi-radi-ahmed/',
-	x: 'https://x.com/idrissiradi',
-	email: 'idrissiradi@gmail.com',
-	cv: 'https://drive.google.com/file/d/1tw2fTA12vEwvv3KPygQz8976vMMA_YJx/preview',
-=======
   github: "https://github.com/idrissiradi",
   linkedin: "https://www.linkedin.com/in/idrissi-radi-ahmed/",
   x: "https://x.com/idrissiradi",
   email: "idrissiradi@gmail.com",
   cv: "https://drive.google.com/file/d/1qLfMYgdjXORYl6sSHJ-y8APXhOf_5U7k/preview",
->>>>>>> Stashed changes
 };
