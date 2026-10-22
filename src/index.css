@@ -5,31 +5,31 @@
 
 @font-face {
   font-display: swap;
-  font-family: 'DM Sans';
+  font-family: "DM Sans";
   font-style: normal;
   font-weight: 400;
-  src: url('/src/assets/fonts/dm-sans-v17-latin-regular.woff2') format('woff2');
+  src: url("/src/assets/fonts/dm-sans-v17-latin-regular.woff2") format("woff2");
 }
 
 @font-face {
   font-display: swap;
-  font-family: 'DM Sans';
+  font-family: "DM Sans";
   font-style: normal;
   font-weight: 700;
-  src: url('/src/assets/fonts/dm-sans-v17-latin-700.woff2') format('woff2');
+  src: url("/src/assets/fonts/dm-sans-v17-latin-700.woff2") format("woff2");
 }
 
 @font-face {
-  font-family: 'Bebas Neue';
-  src: url('/src/assets/fonts/BebasNeue-Regular.woff2') format('woff2');
+  font-family: "Bebas Neue";
+  src: url("/src/assets/fonts/BebasNeue-Regular.woff2") format("woff2");
   font-weight: 400;
   font-style: normal;
   font-display: swap;
 }
 
 @font-face {
-  font-family: 'JetBrains Mono';
-  src: url('/src/assets/fonts/JetBrainsMono-Medium.woff2') format('woff2');
+  font-family: "JetBrains Mono";
+  src: url("/src/assets/fonts/JetBrainsMono-Medium.woff2") format("woff2");
   font-weight: 500;
   font-style: normal;
   font-display: swap;
@@ -197,7 +197,7 @@
 
   body {
     @apply bg-background text-foreground antialiased;
-    font-family: 'DM Sans', sans-serif;
+    font-family: "DM Sans", sans-serif;
     overflow-x: hidden;
   }
 
@@ -207,7 +207,7 @@
   h4,
   h5,
   h6 {
-    font-family: 'Bebas Neue', sans-serif;
+    font-family: "Bebas Neue", sans-serif;
     letter-spacing: 0.02em;
   }
 
