@@ -19,7 +19,7 @@ export function ThemeToggle({ className }: { className?: string }) {
       className={cn(
         "inline-flex h-9 w-9 items-center justify-center rounded-full border border-border text-foreground",
         "transition-colors duration-200 hover:border-primary",
-        "focus-visible:outline focus-visible:outline-2 focus-visible:outline-accent focus-visible:outline-offset-2",
+        "focus-visible:outline-2 focus-visible:outline-accent focus-visible:outline-offset-2",
         className,
       )}
     >

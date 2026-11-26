@@ -3,21 +3,24 @@ import { socialLinks } from "@/constants/portfolio-data";
 export function Contact() {
   return (
     <section className="mx-auto max-w-180 px-6 py-14">
-      <div className="mb-4 font-mono text-sm text-accent uppercase tracking-wide">
+      <h2
+        id="contact"
+        className="mb-4 font-mono text-sm text-accent uppercase tracking-wide"
+      >
         Contact
-      </div>
+      </h2>
 
       <p className="max-w-140 font-sans text-[16px] leading-relaxed text-foreground/85">
         Interested in working together? I'm open to full-time opportunities in
-        I'm open to full-time opportunities in AI Engineering, Applied AI,
-        Python development, and Data Science — on-site, hybrid, remote, or
-        relocation. fastest way to reach me is by email.
+        AI Engineering, Applied AI, Python development, and Data Science —
+        on-site, hybrid, remote, or relocation. The fastest way to reach me is
+        by email.
       </p>
 
       <div className="mt-6 flex flex-wrap gap-5 font-mono text-[13px]">
         <a
           href={`mailto:${socialLinks.email}`}
-          className="text-primary underline-offset-4 hover:underline"
+          className="inline-flex min-h-11 items-center text-primary underline-offset-4 hover:underline focus-visible:outline-2 focus-visible:outline-accent focus-visible:outline-offset-2"
         >
           Email
         </a>
@@ -25,7 +28,7 @@ export function Contact() {
           href={socialLinks.github}
           target="_blank"
           rel="noopener noreferrer"
-          className="text-primary underline-offset-4 hover:underline"
+          className="inline-flex min-h-11 items-center text-primary underline-offset-4 hover:underline focus-visible:outline-2 focus-visible:outline-accent focus-visible:outline-offset-2"
         >
           GitHub
         </a>
@@ -33,7 +36,7 @@ export function Contact() {
           href={socialLinks.linkedin}
           target="_blank"
           rel="noopener noreferrer"
-          className="text-primary underline-offset-4 hover:underline"
+          className="inline-flex min-h-11 items-center text-primary underline-offset-4 hover:underline focus-visible:outline-2 focus-visible:outline-accent focus-visible:outline-offset-2"
         >
           LinkedIn
         </a>
@@ -41,7 +44,7 @@ export function Contact() {
           href={socialLinks.x}
           target="_blank"
           rel="noopener noreferrer"
-          className="text-primary underline-offset-4 hover:underline"
+          className="inline-flex min-h-11 items-center text-primary underline-offset-4 hover:underline focus-visible:outline-2 focus-visible:outline-accent focus-visible:outline-offset-2"
         >
           X
         </a>
@@ -49,7 +52,8 @@ export function Contact() {
           href={socialLinks.cv}
           target="_blank"
           rel="noopener noreferrer"
-          className="text-primary underline-offset-4 hover:underline"
+          aria-label="View CV (opens in a new tab)"
+          className="inline-flex min-h-11 items-center text-primary underline-offset-4 hover:underline focus-visible:outline-2 focus-visible:outline-accent focus-visible:outline-offset-2"
         >
           View CV
         </a>

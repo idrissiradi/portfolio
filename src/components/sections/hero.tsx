@@ -20,29 +20,31 @@ export function Hero() {
       <div className="mt-6 flex flex-wrap gap-5 font-mono text-[13px]">
         <a
           href={`mailto:${socialLinks.email}`}
-          className="text-primary underline-offset-4 hover:underline"
-          target="_blank"
+          className="inline-flex min-h-11 items-center text-primary underline-offset-4 hover:underline focus-visible:outline-2 focus-visible:outline-accent focus-visible:outline-offset-2"
         >
           Email
         </a>
         <a
           href={socialLinks.github}
-          className="text-primary underline-offset-4 hover:underline"
+          className="inline-flex min-h-11 items-center text-primary underline-offset-4 hover:underline focus-visible:outline-2 focus-visible:outline-accent focus-visible:outline-offset-2"
           target="_blank"
+          rel="noopener noreferrer"
         >
           GitHub
         </a>
         <a
           href={socialLinks.linkedin}
-          className="text-primary underline-offset-4 hover:underline"
+          className="inline-flex min-h-11 items-center text-primary underline-offset-4 hover:underline focus-visible:outline-2 focus-visible:outline-accent focus-visible:outline-offset-2"
           target="_blank"
+          rel="noopener noreferrer"
         >
           LinkedIn
         </a>
         <a
           href={socialLinks.x}
-          className="text-primary underline-offset-4 hover:underline"
+          className="inline-flex min-h-11 items-center text-primary underline-offset-4 hover:underline focus-visible:outline-2 focus-visible:outline-accent focus-visible:outline-offset-2"
           target="_blank"
+          rel="noopener noreferrer"
         >
           X
         </a>
