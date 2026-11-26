@@ -10,9 +10,13 @@ export function EducationContent() {
           className={`py-3.5 ${i > 0 ? "border-t border-border" : "pt-1"}`}
         >
           <div className="flex flex-wrap items-baseline justify-between gap-3">
-            <div className="text-base font-semibold">{edu.degree}</div>
+            <div
+              className={`text-base font-semibold ${edu.current ? "text-primary" : ""}`}
+            >
+              {edu.degree}
+            </div>
             {edu.current && (
-              <span className="inline-flex items-center gap-1 font-mono text-xs text-[oklch(0.72_0.12_75)]">
+              <span className="inline-flex items-center gap-1 font-mono text-xs text-accent">
                 <Sparkles className="h-3 w-3 fill-current" /> Current
               </span>
             )}

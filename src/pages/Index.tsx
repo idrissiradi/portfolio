@@ -22,11 +22,11 @@ export default function Index() {
             <AccordionItem id="about" label="About" defaultOpen>
               <AboutContent />
             </AccordionItem>
-            <AccordionItem id="experience" label="Experience">
-              <CareerContent />
-            </AccordionItem>
             <AccordionItem id="projects" label="Projects">
               <ProjectsContent />
+            </AccordionItem>
+            <AccordionItem id="experience" label="Experience">
+              <CareerContent />
             </AccordionItem>
             <AccordionItem id="skills" label="Skills">
               <SkillsContent />

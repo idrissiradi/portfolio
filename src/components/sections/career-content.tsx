@@ -6,37 +6,45 @@ export function CareerContent() {
       {experiences.map((job, i) => (
         <div
           key={`${job.company}-${job.period}`}
-          className={`grid grid-cols-1 gap-2 py-4 sm:grid-cols-[100px_1fr] sm:gap-5 ${
-            i > 0 ? "border-t border-border" : "pt-1"
+          className={`grid grid-cols-1 gap-2 py-5 sm:grid-cols-[140px_1fr] sm:gap-5 ${
+            i > 0 ? "border-t border-border" : "pt-2"
           }`}
         >
-          <div className="font-mono text-[13px] text-muted-foreground sm:pt-0.5">
+          <div className="font-mono text-xs text-muted-foreground sm:pt-1">
             {job.period}
           </div>
 
-          <div>
-            <div className="text-base font-semibold">
+          <div className="relative border-l border-border pl-5">
+            <span
+              aria-hidden="true"
+              className="absolute -left-1 top-1.5 h-2 w-2 rounded-full bg-primary"
+            />
+            <h3 className="text-base font-semibold">
               {job.title}
               {job.current && (
-                <span className="ml-2 font-mono text-xs text-[oklch(0.72_0.12_75)]">
+                <span className="ml-2 font-mono text-xs text-accent">
                   · Current
                 </span>
               )}
-            </div>
+            </h3>
 
             <div className="mt-0.5 flex flex-wrap items-center gap-x-2 font-mono text-sm">
               <span className="text-primary">{job.company}</span>
-              {job.type && (
-                <span className="text-[oklch(0.72_0.12_75)]">· {job.type}</span>
-              )}
+              {job.type && <span className="text-accent">· {job.type}</span>}
               {job.location && (
                 <span className="text-muted-foreground">· {job.location}</span>
               )}
             </div>
 
-            <ul className="mt-2 max-w-135 list-disc space-y-1 pl-5 text-[15px] leading-relaxed text-foreground/80 marker:text-muted-foreground">
+            <ul className="mt-2 max-w-135 list-none space-y-1 pl-1 text-[15px] leading-relaxed text-foreground/80">
               {job.description.map((point) => (
-                <li key={point}>{point}</li>
+                <li key={point} className="flex gap-2.5">
+                  <span
+                    aria-hidden="true"
+                    className="mt-[0.65em] h-1.5 w-1.5 shrink-0 bg-muted-foreground/70"
+                  />
+                  <span>{point}</span>
+                </li>
               ))}
             </ul>
 

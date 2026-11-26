@@ -24,7 +24,7 @@ export function ProjectsContent() {
             )}
 
             {project.featured && (
-              <span className="inline-flex items-center gap-1 font-mono text-xs text-[oklch(0.72_0.12_75)]">
+              <span className="inline-flex items-center gap-1 font-mono text-xs text-accent">
                 <Star className="h-3 w-3 fill-current" />
                 Featured
               </span>
@@ -36,16 +36,18 @@ export function ProjectsContent() {
           </p>
 
           {project.metrics?.length > 0 && (
-            <div className="mt-2.5 flex flex-wrap gap-x-4 gap-y-1 font-mono text-[13px] text-muted-foreground">
+            <dl className="mt-4 grid grid-cols-1 gap-3 min-[480px]:grid-cols-3">
               {project.metrics.slice(0, 3).map((metric) => (
-                <span key={metric.key}>
-                  <b className="font-semibold text-[oklch(0.72_0.12_75)]">
+                <div key={metric.key} className="border-l border-primary pl-3">
+                  <dt className="font-mono text-xs text-muted-foreground">
+                    {metric.key.toLowerCase()}
+                  </dt>
+                  <dd className="mt-0.5 font-mono text-sm font-semibold text-primary">
                     {metric.value}
-                  </b>{" "}
-                  {metric.key.toLowerCase()}
-                </span>
+                  </dd>
+                </div>
               ))}
-            </div>
+            </dl>
           )}
 
           <div className="mt-2.5 flex flex-wrap gap-1.5">

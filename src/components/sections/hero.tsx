@@ -48,6 +48,15 @@ export function Hero() {
         >
           X
         </a>
+        <a
+          href={socialLinks.cv}
+          className="inline-flex min-h-11 items-center text-primary underline-offset-4 hover:underline focus-visible:outline-2 focus-visible:outline-accent focus-visible:outline-offset-2"
+          target="_blank"
+          rel="noopener noreferrer"
+          aria-label="View CV (opens in a new tab)"
+        >
+          View CV
+        </a>
       </div>
     </section>
   );
