@@ -6,11 +6,14 @@ export function Contact() {
       <div className="mb-4 font-mono text-sm text-accent uppercase tracking-wide">
         Contact
       </div>
+
       <p className="max-w-140 font-sans text-[16px] leading-relaxed text-foreground/85">
-        Interested in working together? I'm open to opportunities in AI/ML, Data
-        Scientis, Python development, and full-stack development — on-site,
-        hybrid, remote, or relocation. The fastest way to reach me is by email.
+        Interested in working together? I'm open to full-time opportunities in
+        I'm open to full-time opportunities in AI Engineering, Applied AI,
+        Python development, and Data Science — on-site, hybrid, remote, or
+        relocation. fastest way to reach me is by email.
       </p>
+
       <div className="mt-6 flex flex-wrap gap-5 font-mono text-[13px]">
         <a
           href={`mailto:${socialLinks.email}`}

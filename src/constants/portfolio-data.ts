@@ -1,58 +1,3 @@
-import { Code2, Server, Brain, BarChart3 } from "lucide-react";
-
-export const skills = [
-  { icon: Brain, title: "Data Science & Machine Learning", color: "accent" },
-  {
-    icon: Code2,
-    title: "Deep Learning, NLP & Computer Vision",
-    color: "primary",
-  },
-  { icon: BarChart3, title: "Big Data & Data Engineering", color: "accent" },
-  { icon: Server, title: "MLOps & API Deployment", color: "primary" },
-];
-
-export const stackGroups = [
-  {
-    name: "Machine Learning & Data Science",
-    pills: [
-      { label: "Python", active: true },
-      { label: "scikit-learn", active: true },
-      { label: "pandas", active: true },
-      { label: "NumPy", active: true },
-      { label: "Matplotlib", active: true },
-      { label: "Seaborn", active: true },
-    ],
-  },
-  {
-    name: "Deep Learning & AI",
-    pills: [
-      { label: "PyTorch", active: true },
-      { label: "NLP", active: true },
-      { label: "Computer Vision", active: true },
-      { label: "Transformers", active: true },
-      { label: "Hugging Face", active: true },
-    ],
-  },
-  {
-    name: "Big Data & MLOps",
-    pills: [
-      { label: "PySpark", active: true },
-      { label: "Hadoop", active: true },
-      { label: "FastAPI", active: true },
-      { label: "Docker", active: true },
-    ],
-  },
-  {
-    name: "Backend & Databases",
-    pills: [
-      { label: "Django", active: true },
-      { label: "Laravel", active: true },
-      { label: "PostgreSQL", active: true },
-      { label: "MongoDB", active: true },
-    ],
-  },
-];
-
 export const navLinks = [
   { label: "About", href: "#about" },
   { label: "Projects", href: "#projects" },
@@ -63,60 +8,155 @@ export const navLinks = [
   { label: "Contact", href: "#contact" },
 ];
 
+export const experiences = [
+  {
+    title: "Full-Stack Developer",
+    company: "Self-employed",
+    period: "Jan 2026 – Jul 2026",
+    type: "Freelance",
+    location: "Marrakesh, Morocco",
+    description: [
+      "Designed and developed business applications for accounting, real estate, and rental management using Django, FastAPI, Laravel, and React.",
+      "Built a multi-client accounting platform featuring role-based access control, invoicing, reporting, and dashboards, enabling accountants to manage multiple clients remotely.",
+      "Developed real estate and rental management applications with dashboards for tracking operations, revenue, purchases, sales, and tax-related information.",
+      "Worked directly with clients to understand business requirements and translate operational workflows into tailored software solutions.",
+    ],
+    tech: ["Django", "FastAPI", "Laravel", "React.js", "Python", "PHP", "SQL"],
+    current: false,
+  },
+  {
+    title: "Full Stack Developer",
+    company: "Evoleo Maroc",
+    period: "Nov 2024 – Oct 2025",
+    type: "Full-time",
+    location: "Marrakesh, Morocco",
+    description: [
+      "Led the development of an intelligent invoice digitization and data extraction system for PDF and image documents using FastAPI, React, and PaddleOCR, while mentoring two interns.",
+      "Integrated extracted invoice data into Evoleo Compta, including chart-of-accounts mapping and configurable Excel exports.",
+      "Connected hotel check-in/check-out management data with the company's HR software through a shared MySQL database.",
+      "Provided technical guidance to two interns through code reviews, testing, and development support.",
+    ],
+    tech: [
+      "FastAPI",
+      "React.js",
+      "Python",
+      "PaddleOCR",
+      "MySQL",
+      "JavaScript",
+      "REST APIs",
+    ],
+    current: false,
+  },
+  {
+    title: "Django Developer",
+    company: "GreenCommunication",
+    period: "Apr 2024 – Oct 2024",
+    type: "Full-time",
+    location: "Marrakesh, Morocco",
+    description: [
+      "Developed hotel, restaurant, and car rental management applications using Django, Python, and JavaScript.",
+      "Built a hospitality management application covering room and table reservations, availability, invoicing, customer management, and operational dashboards for monitoring revenue and profitability.",
+      "Developed a car rental management application covering vehicle availability, customer documentation, check-in/check-out operations, and business dashboards.",
+    ],
+    tech: [
+      "Django",
+      "Python",
+      "MySQL",
+      "Tailwind CSS",
+      "HTMX",
+      "Alpine.js",
+      "JavaScript",
+    ],
+    current: false,
+  },
+  {
+    title: "IT Technician",
+    company: "ONSSA Marrakech",
+    period: "Oct 2022 – Mar 2024",
+    type: "Full-time",
+    location: "Marrakesh, Morocco",
+    description: [
+      "Provided IT support and maintained computer equipment, software, and network infrastructure.",
+      "Diagnosed and resolved hardware, software, and network incidents to ensure business continuity.",
+    ],
+    tech: [
+      "IT Support",
+      "Windows",
+      "Microsoft Office",
+      "Hardware",
+      "Networking",
+    ],
+    current: false,
+  },
+  {
+    title: "Web Developer Intern",
+    company: "The Originals Creative Agency",
+    period: "Aug 2022 – Oct 2022",
+    type: "Internship",
+    location: "Marrakesh, Morocco",
+    description: [
+      "Completed an internship focused on full-stack JavaScript development.",
+      "Developed client-facing features using Node.js, Express.js, and React.",
+      "Contributed to API integration and frontend component development.",
+    ],
+    tech: ["Node.js", "Express.js", "React.js", "JavaScript", "REST APIs"],
+    current: false,
+  },
+  {
+    title: "Django Developer Intern",
+    company: "GreenCommunication",
+    period: "Jun 2021 – Oct 2021",
+    type: "Internship",
+    location: "Marrakesh, Morocco",
+    description: [
+      "Completed an internship focused on Django web application development.",
+      "Built application features using Django, MySQL, and Tailwind CSS.",
+      "Gained experience with team workflows, Git version control, and application deployment.",
+    ],
+    tech: ["Django", "Python", "MySQL", "Tailwind CSS", "JavaScript", "Git"],
+    current: false,
+  },
+];
+
 export const projects = [
   // ==================== DATA SCIENCE PROJECTS ====================
   {
     title: "VisioMark (Multimodal Ad Creative Analyzer)",
     description:
-      "Built an end-to-end multimodal AI application that analyzes advertising creatives, classifies visual content and mood, generates captions, and evaluates image-text alignment. Combined EfficientNet-B0, Flan-T5, MiniLM embeddings, and K-Means, with a FastAPI backend and React frontend. Models run locally without external AI APIs.",
+      "Built an end-to-end multimodal AI application that analyzes advertising creatives across visual content, mood, dominant colors, and image-text alignment. Combined EfficientNet-B0 for visual classification, MiniLM embeddings with an InfoNCE-trained alignment head, and Flan-T5 for platform-adapted caption and hashtag generation. Developed a FastAPI backend and React frontend, with models running locally without external AI APIs.",
     tech: [
       "PyTorch",
       "EfficientNet-B0",
-      "HuggingFace",
+      "Hugging Face",
       "Flan-T5",
       "MiniLM",
+      "InfoNCE",
       "FastAPI",
       "React",
+      "MLflow",
       "K-Means",
     ],
-    category: "data-science",
-    status: "completed" as const,
     metrics: [
+      { value: "1,617", key: "Images Analyzed" },
       { value: "EfficientNet-B0", key: "Vision Model" },
-      { value: "Flan-T5", key: "Caption Gen." },
-      { value: "MiniLM", key: "Text Encoder" },
-      { value: "Cosine Similarity", key: "Alignment Score" },
+      { value: "InfoNCE", key: "Alignment Training" },
+      { value: "Flan-T5", key: "Caption Generation" },
     ],
     featured: true,
     link: "https://github.com/idrissiradi/ad-creative-analyzer",
   },
   {
-    title: "Sentiment Classifier (GloVe + Bidirectional LSTM)",
+    title: "Sentiment Classifier (GloVe + LSTM)",
     description:
-      "Built a PyTorch NLP pipeline for binary sentiment classification on SST-2 using frozen GloVe-100d embeddings and a bidirectional LSTM with dropout. Achieved 81.8% validation accuracy.",
+      "Built a PyTorch NLP pipeline for binary sentiment classification on the SST-2 dataset. Implemented a two-layer LSTM classifier using pretrained GloVe 100-dimensional embeddings, comparing frozen and fine-tuned embedding strategies. Achieved 81.81% validation accuracy with fine-tuned embeddings, compared with 80.69% using frozen embeddings.",
     tech: ["PyTorch", "GloVe-100d", "LSTM", "NLP", "SST-2", "Python", "NumPy"],
-    category: "data-science",
-    status: "completed" as const,
     metrics: [
-      { value: "81.8%", key: "Val. Accuracy" },
-      { value: "GloVe-100d", key: "Embeddings" },
-      { value: "BiLSTM", key: "Architecture" },
+      { value: "81.81%", key: "Best Val. Accuracy" },
+      { value: "80.69%", key: "Frozen Embeddings" },
+      { value: "+1.12 pp", key: "Fine-Tuning Gain" },
+      { value: "2-layer LSTM", key: "Architecture" },
     ],
     featured: false,
-    architecture: [
-      { from: "Raw Text", to: "GloVe-100d Embeddings", highlight: true },
-      {
-        from: "GloVe-100d Embeddings",
-        to: "BiLSTM + Dropout",
-        highlight: true,
-      },
-      {
-        from: "BiLSTM + Dropout",
-        to: "Binary Classification",
-        highlight: true,
-      },
-      { label: "SST-2 Dataset · Adam · BCE Loss", accent: true },
-    ],
     link: "https://github.com/idrissiradi/glove-sentiment",
   },
   {
@@ -133,8 +173,6 @@ export const projects = [
       "Seaborn",
       "Kaggle",
     ],
-    category: "data-science",
-    status: "completed" as const,
     metrics: [
       { value: "0.94", key: "Fraud Recall" },
       { value: "0.95", key: "Accuracy" },
@@ -142,50 +180,47 @@ export const projects = [
       { value: "0.3%", key: "Fraud Rate" },
     ],
     featured: false,
-    architecture: [
-      { from: "Raw Data", to: "EDA & Cleaning", highlight: true },
-      { from: "EDA & Cleaning", to: "sklearn Pipeline", highlight: true },
-      {
-        from: "sklearn Pipeline",
-        to: "Logistic Regression",
-        highlight: true,
-      },
-      { label: "Streamlit App", accent: true },
-    ],
     link: "https://github.com/idrissiradi/fraud-detection-ML",
   },
   {
     title: "Telco Customer Churn — Distributed ML",
     description:
-      "Built a distributed classification pipeline using PySpark MLlib on Hadoop/YARN. Compared logistic regression, decision tree, and random forest models, with outputs stored in HDFS as Parquet.",
-    tech: ["PySpark", "Hadoop", "YARN", "MLlib", "Python"],
-    category: "data-science",
-    status: "completed" as const,
+      "Built a distributed customer churn classification pipeline using PySpark MLlib on a Hadoop/YARN environment. Compared logistic regression, decision tree, and random forest models using a structured feature engineering pipeline. Evaluated model performance and stored models and predictions in HDFS.",
+    tech: ["PySpark", "Hadoop", "YARN", "HDFS", "MLlib", "Python"],
     metrics: [
-      { value: "PySpark", key: "Engine" },
-      { value: "YARN", key: "Cluster" },
-      { value: "MLlib", key: "Framework" },
+      { value: "~7,000", key: "Customer Records" },
+      { value: "3", key: "Models Compared" },
+      { value: "PySpark", key: "Processing Engine" },
+      { value: "HDFS", key: "Distributed Storage" },
     ],
     featured: false,
-    architecture: [
-      { from: "Raw CSV", to: "PySpark Pipeline", highlight: true },
-      {
-        from: "PySpark Pipeline",
-        to: "StringIndexer → OHE → VectorAssembler",
-        highlight: true,
-      },
-      {
-        from: "VectorAssembler",
-        to: "LR / DT / Random Forest",
-        highlight: true,
-      },
-      { label: "Hadoop / YARN · HDFS Parquet output", accent: true },
-    ],
     link: "https://github.com/idrissiradi/telco_churn_prediction",
   },
 ];
 
 export const skillCategories = [
+  {
+    title: "LLMs & Agentic AI",
+    skills: [
+      "LLMs",
+      "RAG",
+      "AI Agents",
+      "Prompt Engineering",
+      "Vector Databases",
+      "Hugging Face",
+      "Transformers",
+    ],
+  },
+  {
+    title: "Deep Learning & Generative AI",
+    skills: [
+      "PyTorch",
+      "Deep Learning",
+      "NLP",
+      "Computer Vision",
+      "Model Fine-Tuning",
+    ],
+  },
   {
     title: "Machine Learning & Data Science",
     skills: [
@@ -193,116 +228,40 @@ export const skillCategories = [
       "scikit-learn",
       "Pandas",
       "NumPy",
-      "Matplotlib",
-      "Seaborn",
       "XGBoost",
       "Model Evaluation",
+      "Matplotlib",
+      "Seaborn",
     ],
   },
   {
-    title: "Deep Learning & GenAI",
-    skills: ["PyTorch", "NLP", "Transformers", "HuggingFace", "LLMs", "RAG"],
-  },
-  {
-    title: "Big Data & Data Engineering",
-    skills: ["PySpark", "Hadoop / YARN", "HDFS", "SQL"],
-  },
-  {
-    title: "MLOps & Deployment",
-    skills: ["Docker", "Linux", "MLflow", "Git"],
-  },
-  {
-    title: "Backend & APIs",
-    skills: ["Django", "FastAPI", "Laravel", "Node.js", "Express.js", "Java"],
-  },
-  {
-    title: "Databases",
-    skills: ["PostgreSQL", "MySQL", "MongoDB", "SQLite"],
-  },
-];
-
-export const experiences = [
-  {
-    title: "Freelance Full-Stack Developer",
-    company: "Self-employed",
-    period: "Jan 2026 – Jul 2026",
-    type: "Freelance",
-    location: "Marrakesh, Morocco",
-    description:
-      "Developed custom business web applications for accounting, real estate, and rental/reservation management using Django, FastAPI, Laravel, React, and SQL databases.\nBuilt a multi-client accounting platform with role-based access, invoicing, reporting, and dashboards, enabling accountants to manage clients remotely.\nDeveloped business and rental management applications with dashboards for tracking purchases, sales, profits, and tax-related information, helping replace manual bookkeeping and follow-ups.\nWorked directly with clients to understand their requirements, translate business workflows into technical solutions, and deliver tailored applications.",
-    tech: ["Django", "FastAPI", "Laravel", "React.js", "Python", "PHP", "SQL"],
-    current: false,
-  },
-  {
-    title: "Full Stack Developer",
-    company: "Evoleo Maroc",
-    period: "Nov 2024 – Oct 2025",
-    type: "Full-time",
-    location: "Marrakesh, Morocco",
-    description:
-      "Led development of an invoice-scanning application using FastAPI, React, and PaddleOCR to extract data from PDF and image invoices.\nIntegrated extracted data into accounting software, including chart-of-accounts mapping and configurable Excel exports.\nConnected hotel check-in/check-out data to the company's HR software through a shared MySQL database.\nMentored two interns through code reviews, testing, and technical support.",
-    tech: [
+    title: "Backend & Software Engineering",
+    skills: [
       "FastAPI",
-      "Laravel",
-      "React.js",
-      "MySQL",
-      "Python",
-      "PHP",
-      "JavaScript",
-    ],
-    current: false,
-  },
-  {
-    title: "Django Developer",
-    company: "GreenCommunication",
-    period: "Apr 2024 – Oct 2024",
-    type: "Full-time",
-    location: "Marrakesh, Morocco",
-    description:
-      "Developed reservation and business management applications for the hospitality, restaurant, and car rental sectors using Django, Python, and JavaScript.\nBuilt a riad and restaurant management application covering room and table reservations, meals, activities, availability, invoicing, and client management, with dashboards for monitoring revenue, invoices, and profit.\nDeveloped a car rental application with check-in/check-out, vehicle availability, client document management, and operational dashboards, helping staff manage daily rental operations from one system.",
-    tech: [
       "Django",
-      "MySQL",
-      "Tailwind CSS",
-      "HTMX",
-      "Alpine.js",
-      "JavaScript",
-      "Python",
+      "Laravel",
+      "Node.js",
+      "Express.js",
+      "REST APIs",
+      "Java",
     ],
-    current: false,
   },
   {
-    title: "IT Technician & Data Management",
-    company: "ONSSA Marrakech",
-    period: "Oct 2022 – Mar 2024",
-    type: "Full-time",
-    location: "Marrakesh, Morocco",
-    description:
-      "Provided IT support, resolving hardware, software, and network issues to minimize downtime.\nProcessed and structured operational datasets, preparing Excel reports.",
-    tech: ["Excel", "Windows", "Microsoft Office", "Technical Support"],
-    current: false,
+    title: "Databases & Data Engineering",
+    skills: [
+      "SQL",
+      "PostgreSQL",
+      "MySQL",
+      "MongoDB",
+      "SQLite",
+      "PySpark",
+      "Hadoop / YARN",
+      "HDFS",
+    ],
   },
   {
-    title: "Web Developer Intern",
-    company: "The Originals Creative Agency",
-    period: "Aug 2022 – Oct 2022",
-    type: "Internship",
-    location: "Marrakesh, Morocco",
-    description:
-      "Internship focused on full-stack JavaScript development.\nDeveloped client-facing features using Node.js, Express.js, and ReactJS.\nContributed to API integration and frontend component development.",
-    tech: ["Node.js", "Express.js", "React.js", "JavaScript"],
-    current: false,
-  },
-  {
-    title: "Django Developer Intern",
-    company: "GreenCommunication",
-    period: "Jun 2021 – Oct 2021",
-    type: "Internship",
-    location: "Marrakesh, Morocco",
-    description:
-      "Completed an internship as a Django developer intern.\nBuilt web application features using Django, MySQL, and Tailwind CSS.\nLearned team workflows, version control (Git), and deployment practices.",
-    tech: ["Django", "MySQL", "Tailwind CSS", "JavaScript", "Python"],
-    current: false,
+    title: "MLOps & Development Tools",
+    skills: ["Docker", "MLflow", "Git", "Linux"],
   },
 ];
 
@@ -310,23 +269,34 @@ export const education = [
   {
     degree:
       "Master's Degree in Data Science and Artificial Intelligence (SDIA)",
-    school: "ENSET Mohammedia - Hassan II University of Casablanca",
+    school: "ENSET Mohammedia - Hassan II University of Casablanca, Morocco",
     period: "oct 2026 – Jun 2028",
-    tags: ["AI", "Machine Learning", "Data Science", "Deep Learning"],
+    tags: [
+      "Artificial Intelligence",
+      "Machine Learning",
+      "Data Science",
+      "Deep Learning",
+    ],
     current: true,
   },
   {
     degree:
-      "Professional Bachelor's Degree in Artificial Intelligence, Machine Learning & Big Data",
+      "Bachelor's Degree in Artificial Intelligence, Machine Learning & Big Data",
     school:
-      "National School of Applied Sciences of Khouribga (ENSA Khouribga) - Khouribga, Morocco",
+      "National School of Applied Sciences of Khouribga (ENSA Khouribga) - Sultan Moulay Slimane University (USMS), Morocco",
     period: "Oct 2025 – Jun 2026",
 
-    tags: ["Deep Learning", "Big Data", "Machine Learning", "Data Science"],
+    tags: [
+      "Artificial Intelligence",
+      "Machine Learning",
+      "Deep Learning",
+      "Big Data",
+    ],
     current: false,
   },
   {
-    degree: "Higher Technician Diploma in Information Systems Development",
+    degree:
+      "Higher Technician Diploma (BTS) in Information Systems Development",
     school: "BTS Center Hassan II - Marrakesh, Morocco",
     period: "2017 – 2019",
     current: false,
@@ -340,43 +310,88 @@ export const education = [
 ];
 
 export const certificates = [
-  // --- deeplearning ai ─────────────────────────────
+  // DeepLearning.AI — Certificates
+  {
+    title: "Retrieval Augmented Generation (RAG)",
+    issuer: "DeepLearning.AI",
+    type: "Certificate",
+    date: "Nov 2026",
+    description:
+      "RAG fundamentals and implementation, covering document retrieval, vector databases, and grounding LLM responses in external knowledge.",
+    credentialUrl:
+      "https://www.coursera.org/account/accomplishments/records/RQ2T0RDD585U",
+  },
+  {
+    title: "Generative AI with Large Language Models",
+    issuer: "DeepLearning.AI",
+    type: "Certificate",
+    date: "Nov 2026",
+    description:
+      "LLM fundamentals, generative AI concepts, model adaptation, and the lifecycle of large language model applications.",
+    credentialUrl:
+      "https://www.coursera.org/account/accomplishments/records/WXDB9S2HYSC6",
+  },
   {
     title: "PyTorch for Deep Learning Professional Certificate",
     issuer: "DeepLearning.AI",
+    type: "Professional Certificate",
     date: "2026",
     description:
-      "Professional PyTorch track — building, training, and evaluating deep learning models, with emphasis on real-world deep learning workflows.",
+      "Professional PyTorch training covering deep learning model development, training, evaluation, and practical workflows.",
     credentialUrl:
       "https://coursera.org/share/511cfd1cff4e6f00dc2e2f8d4d6fbdf7",
   },
-  // ── DataCamp — Science tracks ─────────────────────────────────
+
+  // MongoDB — Skill Badges
+  {
+    title: "Building AI Agents with MongoDB",
+    issuer: "MongoDB",
+    type: "Skill Badge",
+    date: "Nov 2026",
+    description:
+      "Hands-on learning badge focused on building AI agent applications with MongoDB.",
+    credentialUrl:
+      "https://www.credly.com/earner/earned/badge/3fcbba1c-4ffa-46ad-ba9c-07028d982df5",
+  },
+  {
+    title: "Memory for AI Applications with MongoDB",
+    issuer: "MongoDB",
+    type: "Skill Badge",
+    date: "Nov 2026",
+    description:
+      "Hands-on learning badge covering memory capabilities for AI applications using MongoDB.",
+    credentialUrl:
+      "https://www.credly.com/badges/f9a71b9a-2cd5-418e-a261-c9435038616e/public_url",
+  },
+
+  // DataCamp — Tracks
   {
     title: "Machine Learning Scientist in Python",
     issuer: "DataCamp",
+    type: "Career Track",
     date: "2026",
     description:
-      "Advanced ML scientist track — supervised/unsupervised learning, model evaluation, feature engineering, and end-to-end ML workflows in Python.",
+      "Career track covering supervised and unsupervised learning, feature engineering, model evaluation, and ML workflows in Python.",
     credentialUrl:
       "https://www.datacamp.com/completed/statement-of-accomplishment/track/cde61f3834c85eb2f07d6acf6981a99207d63306",
   },
   {
     title: "Data Scientist",
     issuer: "DataCamp",
+    type: "Career Track",
     date: "2026",
     description:
-      "Comprehensive data science track covering Python, statistical modeling, machine learning, and data storytelling.",
+      "Career track covering Python, statistical analysis, machine learning, and data-driven insights.",
     credentialUrl:
       "https://www.datacamp.com/completed/statement-of-accomplishment/track/66e8954c2bb20241cd3ae36999eaae854aaeba4e",
   },
-
-  // ── DataCamp — Engineering tracks ────────────────────────────
   {
     title: "Professional Data Engineer",
     issuer: "DataCamp",
+    type: "Career Track",
     date: "2026",
     description:
-      "Advanced data engineering — pipeline architecture, cloud data platforms, workflow orchestration.",
+      "Career track covering data pipelines, data infrastructure, and workflow orchestration.",
     credentialUrl:
       "https://www.datacamp.com/completed/statement-of-accomplishment/track/f6708b3aa7074212d85d3b165bba22cb064530f3",
   },
@@ -387,5 +402,5 @@ export const socialLinks = {
   linkedin: "https://www.linkedin.com/in/idrissi-radi-ahmed/",
   x: "https://x.com/idrissiradi",
   email: "idrissiradi@gmail.com",
-  cv: "https://drive.google.com/file/d/1qLfMYgdjXORYl6sSHJ-y8APXhOf_5U7k/preview",
+  cv: "https://drive.google.com/file/d/1ua6dXjiHcT0a0u5ubG0QjDyJXFESQtA9/preview",
 };
