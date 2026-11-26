@@ -100,24 +100,24 @@
 :root {
   --radius: 0rem;
 
-  --background: oklch(0.19 0.012 65);
+  --background: oklch(0.16 0.012 65);
   --foreground: oklch(0.93 0.015 80);
-  --card: oklch(0.22 0.012 65);
+  --card: oklch(0.2 0.012 65);
   --card-foreground: oklch(0.93 0.015 80);
-  --popover: oklch(0.22 0.012 65);
+  --popover: oklch(0.2 0.012 65);
   --popover-foreground: oklch(0.93 0.015 80);
 
   --primary: oklch(0.72 0.09 145);
-  --primary-foreground: oklch(0.18 0.012 65);
+  --primary-foreground: oklch(0.16 0.012 65);
 
-  --secondary: oklch(0.28 0.012 65);
+  --secondary: oklch(0.25 0.012 65);
   --secondary-foreground: oklch(0.93 0.015 80);
 
-  --muted: oklch(0.29 0.012 65);
+  --muted: oklch(0.26 0.012 65);
   --muted-foreground: oklch(0.7 0.015 80);
 
   --accent: oklch(0.7 0.1 55);
-  --accent-foreground: oklch(0.18 0.012 65);
+  --accent-foreground: oklch(0.16 0.012 65);
 
   --destructive: oklch(0.6 0.2 29);
 
@@ -131,11 +131,11 @@
   --chart-4: oklch(0.75 0.08 80);
   --chart-5: oklch(0.7 0.1 55);
 
-  --sidebar: oklch(0.21 0.012 65);
+  --sidebar: oklch(0.18 0.012 65);
   --sidebar-foreground: oklch(0.93 0.015 80);
   --sidebar-primary: oklch(0.72 0.09 145);
-  --sidebar-primary-foreground: oklch(0.18 0.012 65);
-  --sidebar-accent: oklch(0.28 0.012 65);
+  --sidebar-primary-foreground: oklch(0.16 0.012 65);
+  --sidebar-accent: oklch(0.25 0.012 65);
   --sidebar-accent-foreground: oklch(0.93 0.015 80);
   --sidebar-border: oklch(0.35 0.012 65);
   --sidebar-ring: oklch(0.72 0.09 145);
