@@ -8,7 +8,7 @@ export function SkillsContent() {
           key={group.title}
           className={index > 0 ? "border-t border-border pt-4" : ""}
         >
-          <h3 className="mb-2.5 font-mono text-xs font-semibold uppercase tracking-wide text-muted-foreground">
+          <h3 className="mb-2.5 font-sans text-base font-semibold">
             {group.title}
           </h3>
           <div className="flex flex-wrap gap-2">

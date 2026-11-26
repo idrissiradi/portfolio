@@ -19,7 +19,7 @@ export function CareerContent() {
               aria-hidden="true"
               className="absolute -left-1 top-1.5 h-2 w-2 rounded-full bg-primary"
             />
-            <h3 className="text-base font-semibold">
+            <h3 className="font-sans text-base font-semibold">
               {job.title}
               {job.current && (
                 <span className="ml-2 font-mono text-xs text-accent">

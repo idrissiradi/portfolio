@@ -11,7 +11,7 @@ export function EducationContent() {
         >
           <div className="flex flex-wrap items-baseline justify-between gap-3">
             <div
-              className={`text-base font-semibold ${edu.current ? "text-primary" : ""}`}
+              className={`font-sans text-base font-semibold ${edu.current ? "text-primary" : ""}`}
             >
               {edu.degree}
             </div>
