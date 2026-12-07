@@ -312,6 +312,16 @@ export const education = [
 export const certificates = [
   // DeepLearning.AI — Certificates
   {
+    title: "Agentic AI",
+    issuer: "DeepLearning.AI",
+    type: "Certificate",
+    date: "Nov 2026",
+    description:
+      "Practical foundations of agentic AI development, including agent workflows, tool use, reasoning, and multi-step task execution.",
+    credentialUrl:
+      "https://coursera.org/share/0ed59fb4ef2a391ea0cf89811533ec80",
+  },
+  {
     title: "Retrieval Augmented Generation (RAG)",
     issuer: "DeepLearning.AI",
     type: "Certificate",
@@ -335,13 +345,35 @@ export const certificates = [
     title: "PyTorch for Deep Learning Professional Certificate",
     issuer: "DeepLearning.AI",
     type: "Professional Certificate",
-    date: "2026",
+    date: "Jul 2026",
     description:
       "Professional PyTorch training covering deep learning model development, training, evaluation, and practical workflows.",
     credentialUrl:
       "https://coursera.org/share/511cfd1cff4e6f00dc2e2f8d4d6fbdf7",
   },
 
+  // IBM — Agentic AI
+  {
+    title: "Agentic AI with LangChain and LangGraph",
+    issuer: "IBM",
+    type: "Certificate",
+    date: "Dec 2026",
+    description:
+      "Practical training in building agentic applications using LangChain and LangGraph.",
+    credentialUrl:
+      "https://coursera.org/share/7b44f61585ac796d8b50d0fa9e66eca0",
+  },
+  // Anthropic — Model Context Protocol
+  {
+    title: "Model Context Protocol: Advanced Topics",
+    issuer: "Anthropic",
+    type: "Certificate",
+    date: "Nov 2026",
+    description:
+      "Advanced concepts and implementation patterns for Model Context Protocol (MCP), including connecting AI applications with external tools and systems.",
+    credentialUrl:
+      "https://academy.claude.com/verify/76e03ee88fe28be4dcbd2db0f41394e2",
+  },
   // MongoDB — Skill Badges
   {
     title: "Building AI Agents with MongoDB",
@@ -374,26 +406,6 @@ export const certificates = [
       "Career track covering supervised and unsupervised learning, feature engineering, model evaluation, and ML workflows in Python.",
     credentialUrl:
       "https://www.datacamp.com/completed/statement-of-accomplishment/track/cde61f3834c85eb2f07d6acf6981a99207d63306",
-  },
-  {
-    title: "Data Scientist",
-    issuer: "DataCamp",
-    type: "Career Track",
-    date: "2026",
-    description:
-      "Career track covering Python, statistical analysis, machine learning, and data-driven insights.",
-    credentialUrl:
-      "https://www.datacamp.com/completed/statement-of-accomplishment/track/66e8954c2bb20241cd3ae36999eaae854aaeba4e",
-  },
-  {
-    title: "Professional Data Engineer",
-    issuer: "DataCamp",
-    type: "Career Track",
-    date: "2026",
-    description:
-      "Career track covering data pipelines, data infrastructure, and workflow orchestration.",
-    credentialUrl:
-      "https://www.datacamp.com/completed/statement-of-accomplishment/track/f6708b3aa7074212d85d3b165bba22cb064530f3",
   },
 ];
 
